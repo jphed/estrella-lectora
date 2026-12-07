@@ -1,5 +1,5 @@
 import {build} from 'esbuild';
-import {readFile,writeFile,copyFile,mkdir} from 'node:fs/promises';
+import {readFile,writeFile,copyFile,mkdir,cp} from 'node:fs/promises';
 import path from 'node:path';
 const out=path.resolve(process.argv[2] || 'dist');
 await mkdir(out,{recursive:true});
@@ -9,5 +9,6 @@ const app=await readFile('src/app.js','utf8');
 const logo=app.match(/export const logo=`([^`]+)`/)[1].replace('class="logo"','xmlns="http://www.w3.org/2000/svg"');
 await writeFile(path.join(out,'logo.svg'),logo);
 await writeFile(path.join(out,'.nojekyll'),'');
+await cp('src/audio',path.join(out,'audio'),{recursive:true});
 await copyFile('node_modules/three/LICENSE',path.join(out,'THREE-LICENSE.txt'));
 console.log('Compilado: '+out);
