@@ -1,0 +1,13 @@
+import {build} from 'esbuild';
+import {readFile,writeFile,copyFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+const out=path.resolve(process.argv[2] || 'dist');
+await mkdir(out,{recursive:true});
+await build({entryPoints:['src/app.js'],bundle:true,minify:true,format:'iife',target:['es2022'],outfile:path.join(out,'app.js'),legalComments:'eof'});
+for(const f of ['index.html','styles.css'])await copyFile('src/'+f,path.join(out,f));
+const app=await readFile('src/app.js','utf8');
+const logo=app.match(/export const logo=`([^`]+)`/)[1].replace('class="logo"','xmlns="http://www.w3.org/2000/svg"');
+await writeFile(path.join(out,'logo.svg'),logo);
+await writeFile(path.join(out,'.nojekyll'),'');
+await copyFile('node_modules/three/LICENSE',path.join(out,'THREE-LICENSE.txt'));
+console.log('Compilado: '+out);
