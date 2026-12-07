@@ -1,0 +1,119 @@
+{
+  "es": {
+    "pages": [
+      [
+        "Un mundo en el papel",
+        "Una tarde, un pequeño lector abrió su cuaderno. En una hoja vacía dibujó un camino, una luna y una pregunta: ¿cuántos mundos caben en una página?"
+      ],
+      [
+        "Mirar despacio",
+        "Alguien vio una simple línea. Él imaginó una montaña. Descubrió que mirar con atención podía transformar lo cotidiano en una aventura."
+      ],
+      [
+        "Un dibujo misterioso",
+        "El siguiente dibujo parecía un sombrero verde. Tenía una curva muy alta y una punta pequeña. ¿Sería de verdad un sombrero? El lector decidió investigar."
+      ],
+      [
+        "Lo que hay dentro",
+        "Imaginó una gran serpiente descansando después de comer. Dentro se escondía un elefante de juguete. A veces, para comprender una historia, necesitamos mirar más allá de su forma."
+      ],
+      [
+        "Una página de estrellas",
+        "Al caer la noche, el lector dibujó puntos luminosos. Unió uno con otro, despacio. Las líneas se convirtieron en alas que parecían moverse sobre la hoja."
+      ],
+      [
+        "La aventura continúa",
+        "El ave de papel levantó sus alas. El lector cerró el cuaderno y sonrió: las mejores historias no terminan al cerrar un libro. Se quedan volando en nuestra imaginación."
+      ]
+    ]
+  },
+  "zh": {
+    "pages": [
+      [
+        "纸上的世界",
+        "一天傍晚，一个爱读书的小朋友翻开了画本。他在空白的一页上画了一条小路、一轮月亮，还写下了一个问题：一页纸能装下多少个世界呢？"
+      ],
+      [
+        "慢慢观察",
+        "有人只看到一条普通的线，他却想象出了一座山。他发现，只要用心观察，平凡的事物也能变成一场冒险。"
+      ],
+      [
+        "神秘的画",
+        "下一幅画看起来像一顶绿色的帽子。它有一道高高的弧线，还有一个小小的尖角。那真的是一顶帽子吗？小朋友决定探个究竟。"
+      ],
+      [
+        "里面藏着什么",
+        "他想象一条大蛇吃完东西，正在休息。蛇的肚子里藏着一只玩具小象。有时候，要理解一个故事，我们需要看看外表之外的东西。"
+      ],
+      [
+        "一页星光",
+        "夜幕降临，小朋友在纸上画下闪亮的星星。他慢慢地把星星连在一起。那些线变成了一对翅膀，仿佛正在纸上轻轻扇动。"
+      ],
+      [
+        "冒险还在继续",
+        "纸做的小鸟展开了翅膀。小朋友合上画本，露出了微笑：最美的故事不会随着合上书本而结束。它们会一直在我们的想象中飞翔。"
+      ]
+    ],
+    "ui": {
+      "Estrella Lectora": "阅读之星",
+      "estrella": "阅读",
+      "lectora.": "之星",
+      "Biblioteca": "书架",
+      "El Principito": "小王子",
+      "Capítulo 1": "第一章",
+      "Familias": "家长",
+      "Lectura": "阅读",
+      "Escenas AR": "AR 场景",
+      "Capítulos": "章节",
+      "Escanear": "扫描",
+      "Escaneo de muestra": "模拟扫描",
+      "Libro encontrado": "已找到图书",
+      "Demo AR": "AR 演示",
+      "Muestra": "示例",
+      "¡Capítulo completo!": "本章已完成！",
+      "Contraseña demo": "演示密码",
+      "Escribe cualquier palabra": "任意输入即可",
+      "No uses una contraseña real.": "请勿使用真实密码。",
+      "¿Reiniciar avance?": "要重置进度吗？",
+      "Volver a 2/6 páginas y 1/3 escenas.": "将恢复为已读 2/6 页、已体验 1/3 个场景。",
+      "Navegación principal": "主导航",
+      "Inicio": "首页",
+      "Zona familiar": "家长区",
+      "Volver": "返回",
+      "Volver al libro": "返回图书",
+      "Abrir El Principito": "打开《小王子》",
+      "Escanear el QR de mi libro": "扫描图书二维码",
+      "Avance del capítulo": "本章进度",
+      "Páginas leídas": "已读页数",
+      "Páginas pendientes": "未读页面",
+      "Escenas exploradas": "已体验的场景",
+      "Cambiar a AR": "切换至 AR",
+      "Cambiar a texto": "切换至文字",
+      "Página anterior": "上一页",
+      "Página leída y siguiente": "标记已读并翻到下一页",
+      "Siguiente página en AR": "下一页 AR",
+      "Terminar experiencia": "完成体验",
+      "Terminar lectura": "完成阅读",
+      "Escuchar esta página": "朗读本页",
+      "Detener narración": "停止朗读",
+      "Probar con el libro de ejemplo": "体验示例图书",
+      "Abrir el libro encontrado": "打开已找到的图书",
+      "Pausar animación": "暂停动画",
+      "Reproducir animación": "播放动画",
+      "Revelar el elefante": "显示小象",
+      "Ocultar elefante": "隐藏小象",
+      "Reiniciar demostración": "重置演示",
+      "Volver al inicio": "返回首页",
+      "Cerrar": "关闭",
+      "Entrar al reporte familiar": "查看家长报告",
+      "Confirmar reinicio": "确认重置",
+      "Vista 3D no disponible.": "无法显示 3D 场景。",
+      "Narración no disponible.": "暂时无法朗读。",
+      "Audio no disponible.": "暂时无法播放音频。",
+      "Audio en español no disponible.": "暂时无法播放音频。",
+      "Todo listo para una nueva aventura.": "已重置。",
+      "Idioma": "语言",
+      "Modelo 3D interactivo. Arrastra para rotar.": "可互动的 3D 模型，拖动即可旋转。"
+    }
+  }
+}

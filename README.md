@@ -24,3 +24,7 @@ Node.js 20 o posterior. Ejecutar `npm ci` y `npm run build`. El archivo `build.m
 Para publicar en GitHub Pages, usar los archivos estáticos de la raíz de la rama `main`. El archivo `.nojekyll` desactiva Jekyll. Para probar localmente, servir la carpeta con cualquier servidor HTTP estático.
 
 Three.js mantiene su licencia MIT en `THREE-LICENSE.txt`.
+
+## Idiomas
+
+El selector de banderas en la esquina superior derecha alterna español de México (inicial) y chino simplificado. Traduce la interfaz, los nombres accesibles y los seis textos de lectura. La selección se recuerda en el dispositivo. Cambiar idioma conserva la página actual, el modo texto/AR y el progreso, y detiene el audio anterior. Las narraciones en mandarín están incluidas en `audio/zh/` (zh-CN-XiaoxiaoNeural). El fallback de voz solo permite el idioma seleccionado.
